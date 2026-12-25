@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Walid Khalladi, Senior Software Engineer</title>
+<meta name="author" content="Walid Khalladi">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=block">
+<style>
+@page{size:A4;margin:15mm 17mm 14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#0b6b3a;--quiet:#4b5a52;--line:#c9d6ce}
+body{font:400 10pt/1.42 "Sofia Sans",sans-serif;color:#111;max-width:176mm;margin:auto}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;gap:10mm}header img{width:27mm;height:32.4mm;border-radius:2mm;object-fit:cover;flex:none}
+h1{font:800 38pt/.9 "Sofia Sans Extra Condensed",sans-serif}
+.title{font-size:12.5pt;font-weight:600;color:var(--green);margin-top:5pt}
+.contact{color:var(--quiet);margin-top:5pt;display:flex;flex-wrap:wrap;gap:0 14pt}
+h2{font-size:12.5pt;font-weight:700;color:var(--green);border-bottom:1.2pt solid var(--green);padding-bottom:2pt;margin:14pt 0 7pt;break-after:avoid}
+h3{font-size:10.8pt;font-weight:700}
+.job{margin-top:9pt}.job:first-of-type{margin-top:0}
+.head{display:flex;justify-content:space-between;gap:12pt;break-after:avoid}.when{color:var(--quiet);white-space:nowrap}
+.where{color:var(--quiet);break-after:avoid}
+ul{margin:3pt 0 0 12pt}li{margin-top:2pt;break-inside:avoid}li::marker{color:var(--green)}
+.tech{color:var(--quiet);margin-top:3pt;break-inside:avoid}
+dl{display:grid;grid-template-columns:34mm 1fr;gap:3pt 0}dt{font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1>Walid Khalladi</h1>
+<p class="title">Senior Software Engineer, specialised in mobile development</p>
+<p class="contact"><span>Munich, Germany</span><span><a href="tel:+4917640492033">+49 176 40492033</a></span><span><a href="mailto:walid.khalladi@hotmail.com">walid.khalladi@hotmail.com</a></span><span><a href="https://walidkhalladi.com">walidkhalladi.com</a></span><span><a href="https://github.com/WalidKhalladi">github.com/WalidKhalladi</a></span>
+<span><a href="https://www.linkedin.com/in/walid-khalladi/">linkedin.com/in/walid-khalladi</a></span></p>
+</div>
+<img src="photo.jpg" alt="Walid Khalladi">
+</header>
+
+<h2>Profile</h2>
+<p>Software engineer with more than 10 years of experience. I build Android and iOS apps, the libraries they share, and the servers behind them. In recent years I have also built AI software that analyses camera video and runs entirely on local servers.</p>
+
+<h2>Skills</h2>
+<dl>
+<dt>Mobile</dt><dd>Android, iOS, Kotlin, Java, Swift, Objective-C, C++, Kotlin Multiplatform, Jetpack Compose, SwiftUI, UIKit</dd>
+<dt>Web</dt><dd>TypeScript, React, Next.js, Angular</dd>
+<dt>Servers and data</dt><dd>Spring Boot, Ktor, FastAPI, SQL, PostgreSQL, MongoDB</dd>
+<dt>AI</dt><dd>Computer vision, RAG, Python, PyTorch, TensorFlow, LiteRT, ONNX Runtime</dd>
+<dt>DevOps and CI/CD</dt><dd>Git, Jenkins, GitHub Actions, GitLab CI, Docker</dd>
+</dl>
+
+<h2>Experience</h2>
+<section class="job">
+<div class="head"><h3>Senior Software Engineer</h3><p class="when">March 2018 to today</p></div>
+<p class="where">Boldyn Networks (formerly Smart Mobile Labs), Munich</p>
+<ul>
+<li><b>Streaming apps for Android and iOS.</b> Three apps that film, show and direct live video. Responsible for the architecture, the shared Kotlin Multiplatform library, the apps on both platforms, and the connection of a C++ core to iOS.</li>
+<li><b>AI video analysis.</b> A platform that finds people, checks safety equipment, measures crowd density and raises alerts. Built from scratch: architecture, AI pipeline, backend, web console and deployment. All models run locally on one server.</li>
+<li><b>Mobile network testing.</b> An Android app that measures LTE and 5G networks, also indoors on a floor plan, and a web app that turns the measurements into Word and PDF reports.</li>
+</ul>
+<p class="tech">Kotlin Multiplatform, Compose Multiplatform, Java, Coroutines, C++, JNI, Objective-C++, Camera2, MediaCodec, AVFoundation, VideoToolbox, Python, FastAPI, PostgreSQL, ONNX Runtime, OpenCV, WebRTC, React, TypeScript, Docker, Jenkins</p>
+</section>
+<section class="job">
+<div class="head"><h3>Software Developer</h3><p class="when">July 2017 to February 2018</p></div>
+<p class="where">SEI (Swiss Engineering Institute), for Allianz Deutschland, Munich</p>
+<ul><li>Full-stack development of a platform for underwriters, who use it to assess risks and find the right insurance for a client.</li></ul>
+<p class="tech">Angular, Spring Boot, Oracle, Jenkins</p>
+</section>
+<section class="job">
+<div class="head"><h3>Mobile Software Developer (final-year internship)</h3><p class="when">April to October 2016</p></div>
+<p class="where">SaveCode, Paris</p>
+<ul><li>Developed new modules for the mobile app "eiver" and split the app into modules.</li></ul>
+<p class="tech">Ionic, Cordova, AngularJS, Java</p>
+</section>
+
+<h2>Own projects</h2>
+<section class="job">
+<div class="head"><h3>Chantik</h3><p class="when"><a href="https://chantik.tn">chantik.tn</a></p></div>
+<ul><li>An app for contractors in Tunisia that replaces the paper notebook on construction sites: site diary, payments, workers and documents. It works offline. Idea, design and development of the Android app, the web app and the server.</li></ul>
+<p class="tech">Kotlin, Jetpack Compose, Room, WorkManager, CameraX, Ktor, PostgreSQL, Docker, Next.js, React, TypeScript</p>
+</section>
+<section class="job">
+<div class="head"><h3>Event invitations</h3></div>
+<ul><li>A web app for animated online invitations, with a dashboard for the guest list and the answers. Arabic and French. Idea, design and development.</li></ul>
+<p class="tech">Next.js, React, TypeScript, Tailwind CSS, SQLite, Drizzle, Firebase Authentication, Playwright</p>
+</section>
+
+<h2>Education</h2>
+<section class="job">
+<div class="head"><h3>Software engineering degree (master's level)</h3><p class="when">2011 to 2016</p></div>
+<p class="where">ESPRIT, Tunisia. Specialised in mobile development.</p>
+<ul><li>Projects: a magazine app for Android, iOS and Windows Phone, a shopping app with indoor location (iBeacons), image processing on Android with OpenCV, and games with Unity.</li></ul>
+</section>
+
+<h2>Languages</h2>
+<p>Arabic (native), French (near native), English (fluent, daily working language), German (B1)</p>
+</body>
+</html>
