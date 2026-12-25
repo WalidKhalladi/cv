@@ -13,7 +13,3 @@ Senior software engineer in Munich, specialised in mobile development, with more
 | DevOps and CI/CD | Git, Jenkins, GitHub Actions, GitLab CI, Docker |
 
 [Website](https://walidkhalladi.com) · [LinkedIn](https://www.linkedin.com/in/walid-khalladi/) · [Email](mailto:walid.khalladi@hotmail.com)
-
-## How this repository works
-
-The CV is one HTML page, `cv.html`. `./build.sh` prints it to `Walid_Khalladi_CV.pdf` with Google Chrome.
